@@ -1,0 +1,6 @@
+{
+  "name": "Neon Music Snake Player",
+  "description": "An interactive high-contrast neon Snake game integrated with a procedural music synthesizor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
